@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendário do Advento · Júlia Carvalho</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;700&family=Playfair+Display:ital,wght@1,700;1,900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a Júlia na noite de Natal — quente, adulta, de brasa e não de desenho animado
+   IDEA: caixa de advento de papel encorpado, aberta sobre uma mesa escura de ceia
+   PICTURE: o calendário — 24 portas em vinho, brasa, creme e carvão numa moldura de estrelas cobre
+   COLOUR and TYPE: ID da Júlia (vinho #7f2333, laranja #cf6a3d, creme #f3e9df sobre quase-preto); Anton, Playfair itálico, Archivo
+   LAYOUT: logo e nome centralizados como no link da bio, calendário largo, receita abre num painel por cima */
+:root{color-scheme:dark;--bg:#140e0e;--ink:#f3e9df;--soft:#c9b5a8;--wine:#7f2333;--deep:#561520;--ember:#cf6a3d;--cream:#efe4d6;--coal:#2b2020;--copper:#c08457}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--ink);font:16px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip;
+  background:radial-gradient(1100px 600px at 50% -10%,#3a1a1c 0%,rgba(58,26,28,0) 70%),var(--bg);min-height:100vh}
+.wrap{max-width:1240px;margin:0 auto;padding:clamp(28px,4vw,56px) max(4vw,14px) 44px}
+header{text-align:center;margin-bottom:clamp(22px,3vw,34px)}
+.logo{width:clamp(62px,8vw,86px);height:auto;display:block;margin:0 auto 12px;filter:drop-shadow(0 10px 24px rgba(207,106,61,.25))}
+h1{margin:0;text-wrap:balance}
+h1 .pre{display:block;font:italic 900 clamp(22px,3vw,32px)/1.15 "Playfair Display",Georgia,serif;color:var(--ember)}
+h1 .nome{display:block;font:400 clamp(40px,6.5vw,68px)/1.02 Anton,Impact,sans-serif;letter-spacing:.02em;text-transform:uppercase;margin-top:4px}
+.sub{margin:10px auto 0;max-width:46ch;color:var(--soft);font-size:18px}
+.status{display:inline-flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 14px;margin-top:16px;font-size:14px;color:var(--soft)}
+.status b{color:var(--ink)}
+.pill{border:1px solid rgba(192,132,87,.5);border-radius:99px;padding:6px 14px}
+.prev{background:var(--ember);color:#1b1010;border-radius:99px;padding:6px 14px;font-weight:700}
+/* moldura */
+.frame{padding:clamp(12px,2vw,22px);border-radius:14px;position:relative;
+  background:#1d1515 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 44 44'%3E%3Cpath d='M22 14 23.6 20.4 30 22 23.6 23.6 22 30 20.4 23.6 14 22 20.4 20.4Z' fill='%23c08457' fill-opacity='.55'/%3E%3Ccircle cx='0' cy='0' r='1.2' fill='%23c08457' fill-opacity='.5'/%3E%3Ccircle cx='44' cy='44' r='1.2' fill='%23c08457' fill-opacity='.5'/%3E%3Ccircle cx='44' cy='0' r='1.2' fill='%23c08457' fill-opacity='.5'/%3E%3Ccircle cx='0' cy='44' r='1.2' fill='%23c08457' fill-opacity='.5'/%3E%3C/svg%3E") 0 0/44px 44px;
+  box-shadow:inset 0 0 0 1px rgba(192,132,87,.55),inset 0 0 0 6px #1d1515,inset 0 0 0 7px rgba(192,132,87,.3),0 40px 80px -30px #000}
+.cal{display:flex;flex-direction:column;gap:10px;background:#0f0a0a;padding:10px;border-radius:6px;box-shadow:0 0 0 1px rgba(192,132,87,.35)}
+.row{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:10px;height:clamp(150px,17vw,210px)}
+.cell{grid-column:span var(--w)}
+.stack{display:grid;grid-template-rows:1fr 1fr;gap:10px}
+/* porta */
+.door{position:relative;display:block;width:100%;height:100%;padding:0;border:0;background:none;cursor:pointer;perspective:900px;font:inherit;color:inherit;container-type:size;-webkit-tap-highlight-color:transparent}
+.door:focus-visible{outline:2px solid var(--ember);outline-offset:3px;border-radius:4px}
+.inner{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.3,1.3,.5,1)}
+.door.open .inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:4px;overflow:hidden}
+.front{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px 8px 10px;
+  background-image:linear-gradient(100deg,rgba(255,255,255,.07),rgba(255,255,255,0) 40%,rgba(0,0,0,.12));
+  box-shadow:inset -6px 0 0 rgba(0,0,0,.14),inset 0 -3px 0 rgba(0,0,0,.12)}
+.front::before{content:"";position:absolute;top:0;left:50%;width:26px;height:13px;transform:translateX(-50%);border-radius:0 0 26px 26px;
+  background:linear-gradient(#2a1410,#c08457);box-shadow:inset 0 4px 5px rgba(0,0,0,.55)}
+.c-wine .front{background-color:var(--wine);color:var(--ink)}
+.c-deep .front{background-color:var(--deep);color:var(--ink)}
+.c-ember .front{background-color:var(--ember);color:#1b1010}
+.c-cream .front{background-color:var(--cream);color:var(--wine)}
+.c-coal .front{background-color:var(--coal);color:#e9a27b}
+.num{font:clamp(28px,27cqh,62px)/1 Anton,Impact,sans-serif;letter-spacing:.01em}
+.deco{display:flex;justify-content:center;align-items:flex-end;gap:2px;text-align:center;line-height:1.15;opacity:.9}
+.deco svg{display:block}
+.deco.bottom{position:absolute;bottom:9%;left:6px;right:6px}
+.deco.corner{position:absolute;bottom:9%;right:9%}
+.tag{font:italic 700 clamp(11px,7.5cqh,15px)/1.15 "Playfair Display",serif}
+.script{font:italic 900 clamp(18px,14cqh,32px)/1 "Playfair Display",serif;margin-top:4px}
+.hoje-tag{position:absolute;top:8px;left:8px;font-size:11px;font-weight:700;letter-spacing:.02em;background:#1b1010;color:var(--ember);padding:2px 8px;border-radius:99px;display:none}
+.door.hoje .hoje-tag{display:block}
+.door.hoje:not(.open) .front{animation:brasa 2.6s ease-in-out infinite}
+@keyframes brasa{50%{box-shadow:inset -6px 0 0 rgba(0,0,0,.14),inset 0 0 0 2px rgba(255,170,110,.85),0 0 26px 2px rgba(207,106,61,.55)}}
+.back{transform:rotateY(180deg);background:#1b1313 center/cover no-repeat;color:var(--ink);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;
+  padding:10px;gap:3px;box-shadow:inset 0 0 0 1px rgba(192,132,87,.6),inset 0 0 0 5px #1b1313,inset 0 0 0 6px rgba(192,132,87,.3)}
+.back.has-foto{justify-content:flex-end;box-shadow:inset 0 -80cqh 60cqh -30cqh rgba(15,8,8,.92)}
+.back .dia{font-size:clamp(10px,7cqh,13px);font-weight:700;color:var(--ember)}
+.back .prato{font:italic 700 clamp(13px,10cqh,21px)/1.15 "Playfair Display",serif;text-wrap:balance}
+.back .ver{font-size:clamp(10px,7cqh,13px);font-weight:500;text-decoration:underline;text-underline-offset:3px;color:var(--soft)}
+.door.shake .inner{animation:shake .45s}
+.row.r25{height:clamp(140px,15vw,190px)}
+.script.grande{font-size:clamp(24px,22cqh,46px)}
+.back.natal{gap:6px;padding:14px 6%}
+.back.natal .script{font:italic 900 clamp(22px,20cqh,44px)/1 "Playfair Display",serif;color:var(--ember);font-size:clamp(22px,min(20cqh,10cqw),44px)}
+.back.natal .msg{font-size:clamp(12px,min(9cqh,4.6cqw),17px);line-height:1.45;max-width:62ch;text-wrap:balance}
+.back.natal .ass{font:italic 700 clamp(12px,8cqh,16px) "Playfair Display",serif;color:var(--copper)}
+.door[data-d="25"].open{cursor:default}
+@keyframes shake{20%,60%{transform:translateX(-5px)}40%,80%{transform:translateX(5px)}}
+footer{margin-top:28px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 26px;border-radius:16px;font:700 16px Archivo,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn-ember{background:var(--ember);color:#1b1010}
+.btn-wine{background:var(--wine);color:var(--ink)}
+.btn:focus-visible,.x:focus-visible,.nav button:focus-visible,.ghost:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.lema{font:italic 700 17px "Playfair Display",serif;color:var(--copper)}
+.ghost{font:500 13px Archivo,sans-serif;background:none;border:0;color:var(--soft);text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:44px}
+/* painel */
+.ov{position:fixed;inset:0;background:rgba(8,4,4,.72);backdrop-filter:blur(3px);display:grid;place-items:center;padding:14px;z-index:10;opacity:0;pointer-events:none;transition:opacity .25s}
+.ov.on{opacity:1;pointer-events:auto}
+.card{position:relative;container-type:inline-size;width:min(760px,100%);max-height:calc(100vh - 28px);overflow:auto;background:#1b1313;border-radius:18px;
+  box-shadow:0 0 0 1px rgba(192,132,87,.55),0 40px 90px rgba(0,0,0,.6);transform:translateY(14px);transition:transform .3s}
+.ov.on .card{transform:none}
+.foto{display:block;width:100%;aspect-ratio:4/3;max-height:58vh;object-fit:cover;object-position:50% 50%;border-radius:18px 18px 0 0}
+.body{padding:clamp(22px,4vw,40px)}
+.kicker{font-weight:700;color:var(--ember);font-size:14px}
+.card h2 .ln{display:block;white-space:nowrap}
+.card h2{font:clamp(20px,6.6cqi,46px)/1.05 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;margin:6px 0 10px;text-wrap:balance}
+.card .desc{color:var(--soft);margin:0 0 16px;max-width:60ch}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.meta span{border:1px solid rgba(192,132,87,.45);border-radius:14px;padding:5px 12px;font-size:14px}
+.grid2{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:28px}
+.card h3{font:italic 700 20px "Playfair Display",serif;color:var(--ember);margin:0 0 8px}
+.card ul{margin:0;padding-left:18px}
+.card h4{font-size:14px;font-weight:700;color:var(--soft);margin:16px 0 4px}.card h3+h4{margin-top:0}
+.card li{margin:3px 0}
+.card .passo{display:block;font-weight:700;margin-bottom:2px}.card ol li p{margin:0 0 8px}
+.card ol{margin:0;padding:0;list-style:none;counter-reset:p}
+.card ol li{counter-increment:p;position:relative;padding-left:40px;margin:0 0 12px}
+.card ol li::before{content:counter(p);position:absolute;left:0;top:1px;width:28px;height:28px;border-radius:50%;background:var(--wine);display:grid;place-items:center;font:15px Anton,sans-serif}
+.dica{margin-top:24px;background:rgba(207,106,61,.12);border-left:3px solid var(--ember);border-radius:4px 12px 12px 4px;padding:14px 18px}
+.dica h3{font-size:17px;margin-bottom:4px}
+.acoes{margin-top:22px}
+.aviso{font-size:13px;color:var(--ember);font-weight:700;margin-bottom:8px}
+.x{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(20,14,14,.75);font-size:26px;line-height:1;color:var(--ink);cursor:pointer;z-index:2}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:26px;padding-top:18px;border-top:1px solid rgba(192,132,87,.25)}
+.nav button{font:700 14px Archivo,sans-serif;min-height:44px;padding:0 16px;border-radius:99px;border:1px solid rgba(192,132,87,.5);background:none;color:var(--ink);cursor:pointer}
+.nav button:disabled{opacity:.3;cursor:default}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ember);color:#1b1010;padding:12px 20px;border-radius:99px;font-weight:700;font-size:15px;opacity:0;transition:.3s;z-index:20;pointer-events:none;text-align:center;width:max-content;max-width:calc(100vw - 32px)}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media(max-width:900px){.row{height:clamp(130px,20vw,170px)}.cal,.row,.stack{gap:8px}}
+@media(max-width:640px){
+  .cal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:minmax(118px,auto);gap:8px;padding:8px}
+  .row,.stack{display:contents}.cell{grid-column:auto}
+  .cell.fim{grid-column:1/-1;height:250px}
+    .grid2{grid-template-columns:1fr;gap:22px}
+}
+@media(prefers-reduced-motion:reduce){.inner,.ov,.card,.toast{transition:none}.door.shake .inner,.door.hoje .front{animation:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img class="logo" src="logo.png" alt="Júlia Carvalho">
+    <h1><span class="pre">Calendário do Advento da</span><span class="nome">Júlia Carvalho</span></h1>
+    <p class="sub">1 receita por dia até o Natal</p>
+    <div class="status"><span class="pill" id="msg"></span><span id="cont"></span><span class="prev" id="prevTag" hidden>Modo prévia: tudo liberado</span></div>
+  </header>
+
+  <div class="frame"><div class="cal" id="cal"></div></div>
+
+  <footer>
+    <a class="btn btn-ember" href="https://www.instagram.com/julia.carvalho/" target="_blank" rel="noopener">Me segue no Instagram</a>
+    <button class="ghost" id="reset" type="button">Fechar as portas que eu já abri</button>
+  </footer>
+</div>
+
+<div class="ov" id="ov" aria-hidden="true">
+  <div class="card" role="dialog" aria-modal="true" aria-labelledby="mTitulo">
+    <button class="x" id="fechar" type="button" aria-label="Fechar">×</button>
+    <div id="mConteudo"></div>
+    <div class="body" style="padding-top:0"><div class="nav"><button type="button" id="ant">← Dia anterior</button><button type="button" id="prox">Próximo dia →</button></div></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="receitas.js"></script>
+<script>
+{
+/* ===== CONFIGURAÇÃO =====
+   As portas abrem pela data de Brasília: a porta X abre às 12h de X/12 (HORA), mas só se a receita do dia já estiver no receitas.js. Depois disso continua aberta.
+   Pra conferir tudo antes da hora, abra o link com #previa no final. */
+const ANO = 2026;
+const HORA = 12;
+/* Dias liberados antes da data, pra demonstração (continuam fechados até clicar). Esvaziar ([]) antes de divulgar o link. */
+/* PREVIA = true só na cópia de prévia: todas as portas podem ser abertas pra conferir. No link oficial fica false. */
+const PREVIA = false;
+const DEMO = PREVIA ? Array.from({length: 25}, (_, i) => i + 1) : [];
+const R = window.RECEITAS || {};
+
+/* exemplo mostrado só no modo prévia, nos dias que ainda não têm receita */
+const EXEMPLO = {nome:"Picanha na crosta de ervas",descricao:"Receita de exemplo pra visualizar o layout. A receita real deste dia entra aqui.",tempo:"1h30",rendimento:"8 porções",
+  ingredientes:["1 picanha inteira","Sal grosso","2 colheres de mostarda","Ervas frescas picadas","Pimenta-do-reino moída na hora"],
+  preparo:["Passa a mostarda na carne toda e cobre com as ervas e o sal.","Leva pro fogo indireto com a gordura pra cima.","Quando chegar no ponto, sela rápido no fogo forte.","Descansa 10 minutos e fatia contra a fibra."],
+  dica:"Assa no indireto e sela só no final: fica rosada de ponta a ponta.",video:"https://www.instagram.com/julia.carvalho/"};
+
+/* mensagem que aparece quando a caixinha do dia 25 abre */
+const NATAL = "Obrigada por cozinhar comigo nesses 24 dias. Que a sua mesa esteja cheia de gente querida, de risadas e de boas memórias. Um Natal cheio de amor pra você e pra sua família.";
+
+const LAYOUT = [
+ [[1,3],[2,2],[[3,4],2],[5,2],[6,3]],
+ [[7,2],[8,3],[9,2],[[10,11],2],[12,3]],
+ [[13,3],[[14,15],2],[16,2],[17,3],[18,2]],
+ [[19,2],[[20,21],2],[22,2],[23,2],[24,4]],
+ [[25,12]]
+];
+const COR = {1:"wine",2:"cream",3:"ember",4:"coal",5:"deep",6:"cream",7:"coal",8:"wine",9:"ember",10:"cream",11:"deep",12:"coal",13:"ember",14:"cream",15:"wine",16:"coal",17:"deep",18:"cream",19:"wine",20:"ember",21:"coal",22:"cream",23:"ember",24:"wine",25:"deep"};
+
+const ramo = (w, flip) => {
+  let f = ""; for (let i = 1; i <= 8; i++) { const x = 4 + i*6.4, y = 22 - i*2;
+    f += `<ellipse cx="${x-2}" cy="${y-3.2}" rx="4.2" ry="1.3" transform="rotate(-55 ${x-2} ${y-3.2})"/><ellipse cx="${x+1.5}" cy="${y+2.6}" rx="4.2" ry="1.3" transform="rotate(25 ${x+1.5} ${y+2.6})"/>`; }
+  return `<svg width="${w}" height="${w*.45}" viewBox="0 0 64 28" fill="currentColor" style="${flip?"transform:scaleX(-1)":""}"><path d="M3 25 Q32 16 61 5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>${f}</svg>`;
+};
+const arvore = s => `<svg width="${s}" height="${s*1.3}" viewBox="0 0 20 26" fill="currentColor"><path d="M10 0.5 11 2.6 13.2 2.8 11.5 4.2 12 6.4 10 5.2 8 6.4 8.5 4.2 6.8 2.8 9 2.6Z"/><path d="M10 6 15 12H12.5L17 18H13.8L19 23H1L6.2 18H3L7.5 12H5Z"/><rect x="8.8" y="23" width="2.4" height="3"/></svg>`;
+const estrela = s => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0 13.5 10.5 24 12 13.5 13.5 12 24 10.5 13.5 0 12 10.5 10.5Z"/></svg>`;
+const chama = `<svg width="22" height="30" viewBox="0 0 26 34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M13 2c2 7 10 10 10 19a10 10 0 0 1-20 0c0-6 4-8 5-13 2 4 3 5 4 6 1-4 1-8 1-12Z"/></svg>`;
+const laco = `<svg width="48" height="32" viewBox="0 0 60 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M30 17C19 4 5 6 9 17c3 7 13 5 21 0Zm0 0C41 4 55 6 51 17c-3 7-13 5-21 0Zm0 0-9 20m9-20 9 20"/><circle cx="30" cy="17" r="3" fill="currentColor"/></svg>`;
+const DECO = {
+ 1:`<div class="deco bottom" style="gap:6px">${arvore(16)}${arvore(24)}${arvore(16)}</div>`,
+ 2:`<div class="deco corner">${estrela(16)}</div>`,
+ 6:`<div class="deco bottom tag">noite<br>feliz</div>`,
+ 8:`<div class="deco bottom">${estrela(10)}${estrela(18)}${estrela(10)}</div>`,
+ 12:`<div class="deco bottom">${chama}</div>`,
+ 13:`<div class="deco bottom">${arvore(24)}</div>`,
+ 17:`<div class="deco bottom tag">faltam 8 dias<br>pro Natal</div>`,
+ 19:`<div class="deco bottom">${laco}</div>`,
+ 22:`<div class="deco bottom tag">olha como<br>é fácil!</div>`,
+ 24:`<div class="deco bottom">${estrela(10)}${estrela(18)}${estrela(10)}</div>`,
+ 25:`<div class="deco script grande">Feliz Natal</div><div class="deco bottom" style="gap:8px">${arvore(16)}${arvore(22)}${arvore(16)}</div>`
+};
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const preview = () => location.hash === "#previa";
+const hojeBR = () => {
+  const p = {}; new Intl.DateTimeFormat("en-CA",{timeZone:"America/Sao_Paulo",year:"numeric",month:"numeric",day:"numeric",hour:"numeric",hourCycle:"h23"})
+    .formatToParts(new Date()).forEach(x => p[x.type] = +x.value);
+  return p;
+};
+const chegou = d => { const h = hojeBR(); return h.year > ANO || (h.year === ANO && h.month === 12 && (h.day > d || (h.day === d && h.hour >= HORA))); };
+const pronta = d => d === 25 || !!R[d];
+const liberado = d => preview() || DEMO.includes(d) || (chegou(d) && pronta(d));
+const motivo = d => { const h = hojeBR();
+  if (chegou(d)) return ehHoje(d) ? "A receita de hoje está quase saindo. Volta daqui a pouquinho!" : "Essa receita está chegando. Volta daqui a pouquinho!";
+  if (ehHoje(d)) return `Essa porta abre hoje às ${HORA}h.`;
+  return `Calma! Essa porta só abre em ${d} de dezembro, às ${HORA}h.`; };
+const ehHoje = d => { const h = hojeBR(); return h.year === ANO && h.month === 12 && h.day === d; };
+const receita = d => R[d] || (preview() ? EXEMPLO : null);
+
+let abertas = new Set();
+try { abertas = new Set(JSON.parse(localStorage.getItem((PREVIA ? "advento-jc-previa" : "advento-jc-v2")) || "[]")); } catch (e) {}
+const salvar = () => { try { localStorage.setItem((PREVIA ? "advento-jc-previa" : "advento-jc-v2"), JSON.stringify([...abertas])); } catch (e) {} };
+
+const cal = $("cal");
+const porta = d => `<button class="door c-${COR[d]}" type="button" data-d="${d}">
+  <span class="inner">
+    <span class="face front"><span class="hoje-tag">hoje</span><span class="num">${d}</span>${DECO[d]||""}</span>
+    <span class="face back" aria-hidden="true"></span>
+  </span></button>`;
+cal.innerHTML = LAYOUT.map(r => `<div class="row${r[0][0]===25?" r25":""}">${r.map(([x,w]) =>
+  `<div class="cell${Array.isArray(x)?" stack":""}${x===25?" fim":""}" style="--w:${w}">${Array.isArray(x)?x.map(porta).join(""):porta(x)}</div>`).join("")}</div>`).join("");
+const doors = [...cal.querySelectorAll(".door")];
+
+const pintar = () => {
+  doors.forEach(b => {
+    const d = +b.dataset.d, ok = liberado(d), aberta = ok && abertas.has(d), r = receita(d);
+    b.classList.toggle("locked", !ok); b.classList.toggle("open", aberta); b.classList.toggle("hoje", ehHoje(d));
+    const back = b.querySelector(".back");
+    if (aberta && d === 25) {
+      back.classList.add("natal");
+      back.innerHTML = `<span class="script">Feliz Natal!</span><span class="msg">${esc(NATAL)}</span><span class="ass">Júlia Carvalho</span>`;
+    } else if (aberta) {
+      back.classList.toggle("has-foto", !!(r && r.foto));
+      back.style.backgroundImage = r && r.foto ? `url("${encodeURI(r.foto)}")` : "";
+      back.innerHTML = `<span class="dia">Dia ${d}</span><span class="prato">${r ? tit(r.nome) : "Receita chegando"}</span><span class="ver">${r ? "ver receita" : "volta mais tarde"}</span>`;
+    }
+    b.setAttribute("aria-label", d === 25 ? (aberta ? `Dia 25: Feliz Natal! ${NATAL}` : ok ? "Abrir a caixinha do Natal" : "Dia 25: abre no Natal") : aberta ? `Dia ${d}: ${r ? r.nome : "receita chegando"}. Ver receita` : ok ? `Abrir a porta do dia ${d}` : `Dia ${d}: abre em ${d} de dezembro às ${HORA}h`);
+  });
+  const h = hojeBR(), n = [...abertas].filter(liberado).length;
+  $("msg").textContent = preview() ? "Conferindo o calendário" :
+    (h.year < ANO || (h.year === ANO && h.month < 12)) ? `A primeira porta abre em 1º de dezembro, às ${HORA}h` :
+    (h.year === ANO && h.month === 12 && h.day <= 25) ? (liberado(h.day) ? (h.day === 25 ? "Feliz Natal! A última caixinha já pode ser aberta" : `Hoje é dia ${h.day}: a porta de hoje já está aberta`) :
+      h.hour < HORA ? `A porta de hoje abre às ${HORA}h` : "A receita de hoje está quase saindo") :
+    "Feliz Natal! Todas as portas estão abertas";
+  $("cont").innerHTML = n ? `<b>${n}</b> de 25 abertas` : "";
+  $("prevTag").hidden = !(preview() || PREVIA);
+  if (PREVIA) $("prevTag").textContent = "Prévia: só pra conferir, não é o link oficial";
+};
+
+let tTimer;
+const toast = msg => { const t = $("toast"); t.textContent = msg; t.classList.add("on"); clearTimeout(tTimer); tTimer = setTimeout(() => t.classList.remove("on"), 2600); };
+
+let atual = 0, origem = null;
+const ingr = arr => arr.some(x => typeof x === "object") ? arr.map(g => `<h4>${esc(g.grupo)}</h4>${lista("ul", g.itens)}`).join("") : lista("ul", arr);
+const tit = (t, linhas) => esc(t).replace(/-/g, "\u2060-\u2060").split("\n").map(l => linhas && t.includes("\n") ? `<span class="ln">${l}</span>` : l).join(linhas ? "" : "<br>");
+const lista = (tag, arr) => arr && arr.length ? `<${tag}>${arr.map(x => typeof x === "object" ? `<li><strong class="passo">${esc(x.titulo)}</strong>${(x.texto || []).map(p => `<p>${esc(p)}</p>`).join("")}</li>` : `<li>${esc(x)}</li>`).join("")}</${tag}>` : "";
+const mostrar = d => {
+  atual = d; const r = receita(d);
+  let h;
+  if (!r) {
+    h = `<div class="body" style="padding-top:56px"><div class="kicker">Dia ${d}</div><h2 id="mTitulo">Receita chegando</h2>
+      <p class="desc">A receita do dia ${d} está saindo do fogo. Volta daqui a pouco, ou acompanha no Instagram pra não perder.</p>
+      <a class="btn btn-ember" href="https://www.instagram.com/julia.carvalho/" target="_blank" rel="noopener">Ver no Instagram</a></div>`;
+  } else {
+    const meta = [r.rendimento && `Rende: ${esc(r.rendimento)}`, r.forno && `Forno: ${esc(r.forno)}`, r.tempo && `Tempo: ${esc(r.tempo)}`].filter(Boolean).map(x => `<span>${x}</span>`).join("");
+    h = `${r.foto ? `<img class="foto" src="${esc(encodeURI(r.foto))}" alt="${esc(r.nome)}">` : ""}
+      <div class="body"${r.foto ? "" : ' style="padding-top:56px"'}>
+        ${!R[d] ? `<div class="aviso">Exemplo · só aparece no modo prévia</div>` : ""}
+        <div class="kicker">Dia ${d} de 24</div><h2 id="mTitulo">${tit(r.nome, true)}</h2>
+        ${r.descricao ? `<p class="desc">${esc(r.descricao)}</p>` : ""}${meta ? `<div class="meta">${meta}</div>` : ""}
+        <div class="grid2">
+          ${r.ingredientes && r.ingredientes.length ? `<div><h3>Ingredientes</h3>${ingr(r.ingredientes)}</div>` : ""}
+          ${r.preparo && r.preparo.length ? `<div><h3>Modo de preparo</h3>${lista("ol", r.preparo)}</div>` : ""}
+        </div>
+        ${r.dica ? `<div class="dica"><h3>Dica da Júlia</h3>${esc(r.dica)}</div>` : ""}
+        ${r.video ? `<div class="acoes"><a class="btn btn-wine" href="${esc(r.video)}" target="_blank" rel="noopener">Assistir ao vídeo no Instagram</a></div>` : ""}
+      </div>`;
+  }
+  $("mConteudo").innerHTML = h;
+  $("ant").disabled = !vizinho(-1); $("prox").disabled = !vizinho(1);
+  document.querySelector(".card").scrollTop = 0;
+};
+const vizinho = dir => { for (let d = atual + dir; d >= 1 && d <= 24; d += dir) if (liberado(d)) return d; return 0; };
+const abrirModal = d => { origem = document.activeElement; mostrar(d); $("ov").classList.add("on"); $("ov").setAttribute("aria-hidden","false"); $("fechar").focus(); };
+const fecharModal = () => { $("ov").classList.remove("on"); $("ov").setAttribute("aria-hidden","true"); origem && origem.focus(); };
+const irPara = d => { if (!d) return; if (!abertas.has(d)) { abertas.add(d); salvar(); pintar(); } mostrar(d); };
+
+cal.addEventListener("click", e => {
+  const b = e.target.closest(".door"); if (!b) return;
+  const d = +b.dataset.d;
+  if (!liberado(d)) { b.classList.remove("shake"); void b.offsetWidth; b.classList.add("shake"); toast(motivo(d)); return; }
+  if (!abertas.has(d)) { abertas.add(d); salvar(); pintar(); } else if (d !== 25) abrirModal(d);
+});
+$("fechar").addEventListener("click", fecharModal);
+$("ov").addEventListener("click", e => { if (e.target === $("ov")) fecharModal(); });
+$("ant").addEventListener("click", () => irPara(vizinho(-1)));
+$("prox").addEventListener("click", () => irPara(vizinho(1)));
+document.addEventListener("keydown", e => {
+  if (!$("ov").classList.contains("on")) return;
+  if (e.key === "Escape") fecharModal();
+  if (e.key === "ArrowLeft") $("ant").click();
+  if (e.key === "ArrowRight") $("prox").click();
+});
+$("reset").addEventListener("click", () => { abertas.clear(); salvar(); pintar(); });
+window.addEventListener("hashchange", pintar);
+setInterval(pintar, 60000);
+pintar();
+}
+</script>
+</body>
+</html>
