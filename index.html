@@ -162,6 +162,10 @@ footer{margin-top:28px;display:flex;flex-direction:column;align-items:center;gap
    Pra conferir tudo antes da hora, abra o link com #previa no final. */
 const ANO = 2026;
 const HORA = 12;
+/* horário especial de abertura por dia ("HH:MM"); os outros dias abrem às HORA:00 */
+const HORARIOS = {1: "11:40"};
+const abreMin = d => { const t = HORARIOS[d]; if (!t) return HORA * 60; const [a, b] = t.split(":").map(Number); return a * 60 + b; };
+const abreTxt = d => HORARIOS[d] ? HORARIOS[d].replace(":", "h") : `${HORA}h`;
 /* Dias liberados antes da data, pra demonstração (continuam fechados até clicar). Esvaziar ([]) antes de divulgar o link. */
 /* PREVIA = true só na cópia de prévia: todas as portas podem ser abertas pra conferir. No link oficial fica false. */
 const PREVIA = false;
@@ -213,17 +217,17 @@ const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const preview = () => location.hash === "#previa";
 const hojeBR = () => {
-  const p = {}; new Intl.DateTimeFormat("en-CA",{timeZone:"America/Sao_Paulo",year:"numeric",month:"numeric",day:"numeric",hour:"numeric",hourCycle:"h23"})
+  const p = {}; new Intl.DateTimeFormat("en-CA",{timeZone:"America/Sao_Paulo",year:"numeric",month:"numeric",day:"numeric",hour:"numeric",minute:"numeric",hourCycle:"h23"})
     .formatToParts(new Date()).forEach(x => p[x.type] = +x.value);
   return p;
 };
-const chegou = d => { const h = hojeBR(); return h.year > ANO || (h.year === ANO && h.month === 12 && (h.day > d || (h.day === d && h.hour >= HORA))); };
+const chegou = d => { const h = hojeBR(); return h.year > ANO || (h.year === ANO && h.month === 12 && (h.day > d || (h.day === d && h.hour * 60 + h.minute >= abreMin(d)))); };
 const pronta = d => d === 25 || !!R[d];
 const liberado = d => preview() || DEMO.includes(d) || (chegou(d) && pronta(d));
 const motivo = d => { const h = hojeBR();
   if (chegou(d)) return ehHoje(d) ? "A receita de hoje está quase saindo. Volta daqui a pouquinho!" : "Essa receita está chegando. Volta daqui a pouquinho!";
-  if (ehHoje(d)) return `Essa porta abre hoje às ${HORA}h.`;
-  return `Calma! Essa porta só abre em ${d} de dezembro, às ${HORA}h.`; };
+  if (ehHoje(d)) return `Essa porta abre hoje às ${abreTxt(d)}.`;
+  return `Calma! Essa porta só abre em ${d} de dezembro, às ${abreTxt(d)}.`; };
 const ehHoje = d => { const h = hojeBR(); return h.year === ANO && h.month === 12 && h.day === d; };
 const receita = d => R[d] || (preview() ? EXEMPLO : null);
 
@@ -254,13 +258,13 @@ const pintar = () => {
       back.style.backgroundImage = r && r.foto ? `url("${encodeURI(r.foto)}")` : "";
       back.innerHTML = `<span class="dia">Dia ${d}</span><span class="prato">${r ? tit(r.nome) : "Receita chegando"}</span><span class="ver">${r ? "ver receita" : "volta mais tarde"}</span>`;
     }
-    b.setAttribute("aria-label", d === 25 ? (aberta ? `Dia 25: Feliz Natal! ${NATAL}` : ok ? "Abrir a caixinha do Natal" : "Dia 25: abre no Natal") : aberta ? `Dia ${d}: ${r ? r.nome : "receita chegando"}. Ver receita` : ok ? `Abrir a porta do dia ${d}` : `Dia ${d}: abre em ${d} de dezembro às ${HORA}h`);
+    b.setAttribute("aria-label", d === 25 ? (aberta ? `Dia 25: Feliz Natal! ${NATAL}` : ok ? "Abrir a caixinha do Natal" : "Dia 25: abre no Natal") : aberta ? `Dia ${d}: ${r ? r.nome : "receita chegando"}. Ver receita` : ok ? `Abrir a porta do dia ${d}` : `Dia ${d}: abre em ${d} de dezembro às ${abreTxt(d)}`);
   });
   const h = hojeBR(), n = [...abertas].filter(liberado).length;
   $("msg").textContent = preview() ? "Conferindo o calendário" :
-    (h.year < ANO || (h.year === ANO && h.month < 12)) ? `A primeira porta abre em 1º de dezembro, às ${HORA}h` :
+    (h.year < ANO || (h.year === ANO && h.month < 12)) ? `A primeira porta abre em 1º de dezembro, às ${abreTxt(1)}` :
     (h.year === ANO && h.month === 12 && h.day <= 25) ? (liberado(h.day) ? (h.day === 25 ? "Feliz Natal! A última caixinha já pode ser aberta" : `Hoje é dia ${h.day}: a porta de hoje já está aberta`) :
-      h.hour < HORA ? `A porta de hoje abre às ${HORA}h` : "A receita de hoje está quase saindo") :
+      h.hour * 60 + h.minute < abreMin(h.day) ? `A porta de hoje abre às ${abreTxt(h.day)}` : "A receita de hoje está quase saindo") :
     "Feliz Natal! Todas as portas estão abertas";
   $("cont").innerHTML = n ? `<b>${n}</b> de 25 abertas` : "";
   $("prevTag").hidden = !(preview() || PREVIA);
