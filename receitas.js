@@ -13,6 +13,7 @@ window.RECEITAS = {
     rendimento: "4 a 6 porções",
     forno: "200 °C",
     tempo: "30 a 40 min de forno",
+    video: "https://www.instagram.com/reel/DgaN28-MfBA/",
     ingredientes: [
       {grupo: "Bacalhau", itens: [
         "400 g de bacalhau dessalgado",
