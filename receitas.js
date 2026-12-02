@@ -67,4 +67,38 @@ window.RECEITAS = {
       ]}
     ]
   },
+  2: {
+    nome: "Steak tartare",
+    descricao: "Pra primeira entrada do nosso calendário, trouxe uma receita que eu faço todo ano lá em Prudente na ceia de Natal.",
+    foto: "fotos/dia-02-tartare.jpg",
+    ingredientes: [
+      {grupo: "Steak tartare", itens: [
+        "300 g de filé-mignon",
+        "1/2 cebola roxa picada",
+        "1 colher (sopa) de alcaparras picadas",
+        "2 colheres (sopa) de picles picados",
+        "1 colher (sopa) de mostarda Dijon",
+        "1 colher (sopa) de molho inglês",
+        "2 colheres (sopa) de azeite",
+        "Molho de pimenta a gosto",
+        "Pimenta-do-reino a gosto",
+        "Sal a gosto"
+      ]},
+      {grupo: "Base e finalização", itens: [
+        "200 g de massa de pastel",
+        "15 ovos de codorna",
+        "Cebolete a gosto",
+        "Óleo pra fritar",
+        "Azeite pra fritar os ovos"
+      ]}
+    ],
+    preparo: [
+      "Limpa o filé-mignon, tirando as membranas e a gordura. Pica na ponta da faca, em cubinhos bem pequenos.",
+      "Num bowl, junta a carne com a cebola, as alcaparras e o picles. Tempera com a mostarda, pimenta-do-reino, azeite, molho inglês, molho de pimenta e sal. Mistura delicado e deixa na geladeira até montar.",
+      "Corta a massa de pastel em retângulos pequenos e frita em óleo a uns 170 °C até ficar dourada e crocante. Escorre no papel-toalha.",
+      "Frita os ovos de codorna num fio de azeite até a clara e a gema firmarem.",
+      "Pra montar, coloca o steak tartare em cima da massinha crocante, um ovinho por cima e finaliza com cebolete picada."
+    ],
+    dica: "Usa uma carne fresca, de qualidade e de procedência confiável. E monta só na hora de servir, pra carne não ficar fora da geladeira e pra massa continuar crocante."
+  },
 };
