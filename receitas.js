@@ -102,4 +102,43 @@ window.RECEITAS = {
     ],
     dica: "Usa uma carne fresca, de qualidade e de procedência confiável. E monta só na hora de servir, pra carne não ficar fora da geladeira e pra massa continuar crocante."
   },
+  3: {
+    nome: "Batata gratinada",
+    descricao: "Pro primeiro acompanhamento do nosso calendário, trouxe uma receita que não pode faltar na ceia.",
+    foto: "fotos/dia-03-batata.jpg",
+    forno: "180 °C",
+    tempo: "mais ou menos 1 hora",
+    ingredientes: [
+      {grupo: "Batatas", itens: [
+        "4 batatas Asterix médias a grandes"
+      ]},
+      {grupo: "Cebola caramelizada com bacon", itens: [
+        "200 g de bacon em cubinhos",
+        "2 cebolas grandes fatiadas"
+      ]},
+      {grupo: "Creme de queijo", itens: [
+        "30 g de manteiga",
+        "30 g de farinha de trigo",
+        "300 ml de creme de leite fresco",
+        "300 ml de leite integral",
+        "150 g de queijo Canastra ralado",
+        "80 g de parmesão ralado",
+        "Noz-moscada a gosto",
+        "Pimenta-do-reino a gosto",
+        "Sal a gosto"
+      ]},
+      {grupo: "Finalização", itens: [
+        "50 g de queijo Canastra ralado",
+        "50 g de parmesão ralado"
+      ]}
+    ],
+    preparo: [
+      "Frita o bacon até dourar e ficar crocante. Tira e reserva, deixando a gordura na frigideira.",
+      "Na mesma frigideira, carameliza as cebolas em fogo médio pra baixo até dourarem bem. Volta o bacon, mistura e reserva.",
+      "Corta as batatas Asterix em lâminas fininhas, de 2 a 3 mm.",
+      "Derrete a manteiga, junta a farinha e mexe por 2 minutinhos. Vai colocando o leite e o creme de leite aos poucos, mexendo sempre, até ficar liso. Junta o Canastra e o parmesão até derreter e tempera com sal, pimenta e noz-moscada.",
+      "Numa frigideira que pode ir pro forno, intercala as lâminas de batata crua com metade do creme, coloca a cebola com bacon, cobre com o resto do creme e finaliza com os queijos ralados.",
+      "Forno a 180 °C por 40 a 50 minutos, até a batata ficar macia e dourar por cima. Espera 5 minutinhos e serve."
+    ]
+  },
 };
