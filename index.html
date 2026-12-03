@@ -154,7 +154,7 @@ footer{margin-top:28px;display:flex;flex-direction:column;align-items:center;gap
 </div>
 <div class="toast" id="toast" role="status"></div>
 
-<script src="receitas.js"></script>
+<script>/* sempre busca a versão mais nova das receitas, sem cache */document.write('<script src="receitas.js?t=' + Date.now() + '"><\/script>');</script>
 <script>
 {
 /* ===== CONFIGURAÇÃO =====
