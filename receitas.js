@@ -71,6 +71,7 @@ window.RECEITAS = {
     nome: "Steak tartare",
     descricao: "Pra primeira entrada do nosso calendário, trouxe uma receita que eu faço todo ano lá em Prudente na ceia de Natal.",
     foto: "fotos/dia-02-tartare.jpg",
+    video: "https://www.instagram.com/p/DgczVWysOjv/",
     ingredientes: [
       {grupo: "Steak tartare", itens: [
         "300 g de filé-mignon",
