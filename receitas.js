@@ -106,6 +106,7 @@ window.RECEITAS = {
     nome: "Batata gratinada",
     descricao: "Pro primeiro acompanhamento do nosso calendário, trouxe uma receita que não pode faltar na ceia.",
     foto: "fotos/dia-03-batata.jpg",
+    video: "https://www.instagram.com/p/DgfXd5bB5R5/",
     forno: "180 °C",
     tempo: "mais ou menos 1 hora",
     ingredientes: [
