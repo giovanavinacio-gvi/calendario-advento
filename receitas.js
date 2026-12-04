@@ -142,4 +142,40 @@ window.RECEITAS = {
       "Forno a 180 °C por 40 a 50 minutos, até a batata ficar macia e dourar por cima. Espera 5 minutinhos e serve."
     ]
   },
+  4: {
+    nome: "Panna cotta de\nfrutas vermelhas",
+    descricao: "Pra primeira sobremesa do nosso calendário, uma panna cotta cremosa com calda de frutas vermelhas que deixa a mesa da ceia linda.",
+    foto: "fotos/dia-04-pannacotta.jpg",
+    ingredientes: [
+      {grupo: "Panna cotta", itens: [
+        "4 colheres (sopa) de água",
+        "5 g de gelatina em pó sem sabor",
+        "2 xícaras de creme de leite fresco (480 ml)",
+        "1/3 de xícara de açúcar",
+        "1 colher de extrato de baunilha"
+      ]},
+      {grupo: "Calda de frutas vermelhas", itens: [
+        "200 g de frutas vermelhas (morango, mirtilo e framboesa)",
+        "1/2 xícara de açúcar",
+        "Suco de 1 limão"
+      ]}
+    ],
+    preparo: [
+      {titulo: "Panna cotta", texto: [
+        "Hidrata a gelatina na água e leva pro micro-ondas por alguns segundos, até dissolver.",
+        "Numa panela, junta o creme de leite fresco, o açúcar e a baunilha. Leva em fogo baixo, mexendo até dissolver o açúcar, sem deixar ferver.",
+        "Desliga o fogo, junta a gelatina hidratada e mistura bem.",
+        "Distribui nos potinhos e leva pra geladeira de um dia pro outro."
+      ]},
+      {titulo: "Calda", texto: [
+        "Numa panela, coloca as frutas, o açúcar e o suco de limão.",
+        "Cozinha em fogo baixo, mexendo de vez em quando, até as frutas ficarem macias e a calda encorpar.",
+        "Bate só um pouquinho com o mixer, deixando uns pedacinhos de fruta. Deixa esfriar completamente."
+      ]},
+      {titulo: "Montagem", texto: [
+        "Com a panna cotta firme, coloca a calda fria por cima e volta pra geladeira até servir."
+      ]}
+    ],
+    dica: "Respeita a quantidade de gelatina, que é o que deixa ela firme mas bem cremosa. Pode trocar o creme de leite fresco pelo de caixinha que dá certo também."
+  },
 };

@@ -163,10 +163,10 @@ footer{margin-top:28px;display:flex;flex-direction:column;align-items:center;gap
 const ANO = 2026;
 const HORA = 12;
 /* horário de abertura das portas (Brasília); HORARIOS permite um horário diferente num dia específico, ex.: {5: "18:00"} */
-const PADRAO = "11:40";
+const PADRAO = "18:00";
 const HORARIOS = {};
 const abreMin = d => { const t = HORARIOS[d] || PADRAO; const [a, b] = t.split(":").map(Number); return a * 60 + b; };
-const abreTxt = d => (HORARIOS[d] || PADRAO).replace(":", "h");
+const abreTxt = d => (HORARIOS[d] || PADRAO).replace(":00", "h").replace(":", "h");
 /* Dias liberados antes da data, pra demonstração (continuam fechados até clicar). Esvaziar ([]) antes de divulgar o link. */
 /* PREVIA = true só na cópia de prévia: todas as portas podem ser abertas pra conferir. No link oficial fica false. */
 const PREVIA = false;
