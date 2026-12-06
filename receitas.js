@@ -146,6 +146,7 @@ window.RECEITAS = {
     nome: "Panna cotta de\nfrutas vermelhas",
     descricao: "Pra primeira sobremesa do nosso calendário, uma panna cotta cremosa com calda de frutas vermelhas que deixa a mesa da ceia linda.",
     foto: "fotos/dia-04-pannacotta.jpg",
+    video: "https://www.instagram.com/reel/Dginu-_htOB/",
     ingredientes: [
       {grupo: "Panna cotta", itens: [
         "4 colheres (sopa) de água",
@@ -182,6 +183,7 @@ window.RECEITAS = {
     nome: "Arroz árabe",
     descricao: "O arroz pra quem não gosta de uva-passa na ceia de Natal: arroz árabe com cabelo de anjo, vinho branco e amêndoas tostadas.",
     foto: "fotos/dia-05-arroz.jpg",
+    video: "https://www.instagram.com/reel/DglMduNB1Lx/",
     rendimento: "6 a 8 porções",
     tempo: "35 minutos",
     ingredientes: [
