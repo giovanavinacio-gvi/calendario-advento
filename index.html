@@ -102,6 +102,7 @@ footer{margin-top:28px;display:flex;flex-direction:column;align-items:center;gap
 .grid2{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:28px}
 .card h3{font:italic 700 20px "Playfair Display",serif;color:var(--ember);margin:0 0 8px}
 .card ul{margin:0;padding-left:18px}
+.card .nota{font-size:14px;font-style:italic;color:var(--soft);margin:6px 0 0}
 .card h4{font-size:14px;font-weight:700;color:var(--soft);margin:16px 0 4px}.card h3+h4{margin-top:0}
 .card li{margin:3px 0}
 .card .passo{display:block;font-weight:700;margin-bottom:2px}.card ol li p{margin:0 0 8px}
@@ -276,7 +277,7 @@ let tTimer;
 const toast = msg => { const t = $("toast"); t.textContent = msg; t.classList.add("on"); clearTimeout(tTimer); tTimer = setTimeout(() => t.classList.remove("on"), 2600); };
 
 let atual = 0, origem = null;
-const ingr = arr => arr.some(x => typeof x === "object") ? arr.map(g => `<h4>${esc(g.grupo)}</h4>${lista("ul", g.itens)}`).join("") : lista("ul", arr);
+const ingr = arr => arr.some(x => typeof x === "object") ? arr.map(g => `${g.grupo ? `<h4>${esc(g.grupo)}</h4>` : ""}${lista("ul", g.itens)}${g.nota ? `<p class="nota">${esc(g.nota)}</p>` : ""}`).join("") : lista("ul", arr);
 const tit = (t, linhas) => esc(t).replace(/-/g, "\u2060-\u2060").split("\n").map(l => linhas && t.includes("\n") ? `<span class="ln">${l}</span>` : l).join(linhas ? "" : "<br>");
 const lista = (tag, arr) => arr && arr.length ? `<${tag}>${arr.map(x => typeof x === "object" ? `<li><strong class="passo">${esc(x.titulo)}</strong>${(x.texto || []).map(p => `<p>${esc(p)}</p>`).join("")}</li>` : `<li>${esc(x)}</li>`).join("")}</${tag}>` : "";
 const mostrar = d => {

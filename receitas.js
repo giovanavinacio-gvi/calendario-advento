@@ -11,7 +11,7 @@ window.RECEITAS = {
     descricao: "Hoje o calendário abre com um prato que é a cara do Natal: bacalhau cremoso coberto por uma massa folhada dourada e crocante.",
     foto: "fotos/dia-01-bacalhau.jpg",
     rendimento: "4 a 6 porções",
-    forno: "200 °C",
+    forno: "200 °C",
     tempo: "30 a 40 min de forno",
     video: "https://www.instagram.com/reel/DgaN28-MfBA/",
     ingredientes: [
@@ -62,7 +62,7 @@ window.RECEITAS = {
       ]},
       {titulo: "Montagem e finalização", texto: [
         "Corte a massa folhada em tiras de aproximadamente 2,5 cm e distribua sobre a travessa, formando uma trama entrelaçada de maneira orgânica e rústica.",
-        "Pincele a massa com manteiga derretida e leve ao forno preaquecido a 200 °C por 30 a 40 minutos, até que a massa esteja crescida, dourada e crocante e o recheio esteja quente.",
+        "Pincele a massa com manteiga derretida e leve ao forno preaquecido a 200 °C por 30 a 40 minutos, até que a massa esteja crescida, dourada e crocante e o recheio esteja quente.",
         "Deixe descansar por 5 a 10 minutos antes de servir."
       ]}
     ]
@@ -96,7 +96,7 @@ window.RECEITAS = {
     preparo: [
       "Limpa o filé-mignon, tirando as membranas e a gordura. Pica na ponta da faca, em cubinhos bem pequenos.",
       "Num bowl, junta a carne com a cebola, as alcaparras e o picles. Tempera com a mostarda, pimenta-do-reino, azeite, molho inglês, molho de pimenta e sal. Mistura delicado e deixa na geladeira até montar.",
-      "Corta a massa de pastel em retângulos pequenos e frita em óleo a uns 170 °C até ficar dourada e crocante. Escorre no papel-toalha.",
+      "Corta a massa de pastel em retângulos pequenos e frita em óleo a uns 170 °C até ficar dourada e crocante. Escorre no papel-toalha.",
       "Frita os ovos de codorna num fio de azeite até a clara e a gema firmarem.",
       "Pra montar, coloca o steak tartare em cima da massinha crocante, um ovinho por cima e finaliza com cebolete picada."
     ],
@@ -107,7 +107,7 @@ window.RECEITAS = {
     descricao: "Pro primeiro acompanhamento do nosso calendário, trouxe uma receita que não pode faltar na ceia.",
     foto: "fotos/dia-03-batata.jpg",
     video: "https://www.instagram.com/p/DgfXd5bB5R5/",
-    forno: "180 °C",
+    forno: "180 °C",
     tempo: "mais ou menos 1 hora",
     ingredientes: [
       {grupo: "Batatas", itens: [
@@ -139,7 +139,7 @@ window.RECEITAS = {
       "Corta as batatas Asterix em lâminas fininhas, de 2 a 3 mm.",
       "Derrete a manteiga, junta a farinha e mexe por 2 minutinhos. Vai colocando o leite e o creme de leite aos poucos, mexendo sempre, até ficar liso. Junta o Canastra e o parmesão até derreter e tempera com sal, pimenta e noz-moscada.",
       "Numa frigideira que pode ir pro forno, intercala as lâminas de batata crua com metade do creme, coloca a cebola com bacon, cobre com o resto do creme e finaliza com os queijos ralados.",
-      "Forno a 180 °C por 40 a 50 minutos, até a batata ficar macia e dourar por cima. Espera 5 minutinhos e serve."
+      "Forno a 180 °C por 40 a 50 minutos, até a batata ficar macia e dourar por cima. Espera 5 minutinhos e serve."
     ]
   },
   4: {
@@ -177,5 +177,65 @@ window.RECEITAS = {
       ]}
     ],
     dica: "Respeita a quantidade de gelatina, que é o que deixa ela firme mas bem cremosa. Pode trocar o creme de leite fresco pelo de caixinha que dá certo também."
+  },
+  5: {
+    nome: "Arroz árabe",
+    descricao: "O arroz pra quem não gosta de uva-passa na ceia de Natal: arroz árabe com cabelo de anjo, vinho branco e amêndoas tostadas.",
+    foto: "fotos/dia-05-arroz.jpg",
+    rendimento: "6 a 8 porções",
+    tempo: "35 minutos",
+    ingredientes: [
+      {grupo: "Arroz", itens: [
+        "2 xícaras de arroz branco cru",
+        "100 g de macarrão cabelo de anjo",
+        "3 colheres (sopa) de azeite",
+        "1 cebola pequena picada",
+        "150 ml de vinho branco seco",
+        "1 litro de água quente, mais ou menos",
+        "Sal a gosto"
+      ]},
+      {grupo: "Finalização", itens: [
+        "100 g de amêndoas laminadas tostadas",
+        "Cheiro-verde fresco picado a gosto"
+      ]}
+    ],
+    preparo: [
+      "Quebra o cabelo de anjo com as mãos, grosseiramente mesmo. Numa frigideira ampla, aquece o azeite e tosta o macarrão, mexendo sempre em fogo médio, até ficar bem castanho. Cuidado pra não queimar. Essa parte é o que dá sabor e cor pro arroz.",
+      "Na mesma frigideira, sem tirar o cabelo de anjo, refoga a cebola até ficar translúcida. Junta o arroz cru e refoga por uns 2 minutinhos, pra tostar levemente os grãos.",
+      "Coloca o vinho branco seco e deixa reduzir quase tudo, mexendo delicado.",
+      "Junta a água quente e ajusta o sal. Usa um pouquinho mais de água que o normal, porque além do arroz, o macarrão também precisa cozinhar. Cozinha em fogo baixo, com a frigideira meio tampada, por 15 a 20 minutos, até secar e o arroz ficar macio. Desliga, deixa descansar 5 minutos e solta com o garfo.",
+      "Finaliza com cheiro-verde fresco e bastante amêndoa laminada tostada por cima."
+    ]
+  },
+  6: {
+    nome: "Cupim defumado",
+    descricao: "Bora de churrasco? Macio, extremamente suculento e com uma crosta cheia de sabor.",
+    foto: "fotos/dia-06-cupim.jpg",
+    ingredientes: [
+      {grupo: "Cupim", itens: [
+        "1 peça de cupim com bastante gordura entremeada",
+        "Molho de ostra pra besuntar",
+        "Dry rub bovino ou o tempero caseiro aqui de baixo",
+        "Lenha frutífera da sua preferência",
+        "Papel-alumínio grosso"
+      ]},
+      {grupo: "Dry rub caseiro", itens: [
+        "3 colheres (sopa) de sal de parrilla",
+        "1 colher (sopa) de pimenta-do-reino moída grossa",
+        "1 colher (sopa) de alho em pó"
+      ], nota: "Mistura tudo. Diferente dos americanos, eu prefiro usar menos pimenta-do-reino."}
+    ],
+    preparo: [
+      "Escolhe um cupim com bastante gordura entremeada e tira só o excesso de gordura de fora, se precisar.",
+      "Besunta toda a peça com molho de ostra, que vai ser a cola do tempero e ainda dá sabor e umami.",
+      "Aplica o dry rub por toda a superfície.",
+      "Deixa o defumador entre 140 °C e 150 °C, com a lenha frutífera que você gosta.",
+      "Defuma por umas 3 horas, até formar aquela crosta escura e bonita, o bark.",
+      "Embrulha em papel-alumínio grosso, com várias camadas pra gordura não vazar.",
+      "Volta pro defumador na mesma temperatura, até chegar em uns 94 °C por dentro e ficar macio quando você enfia a sonda.",
+      "Tira e deixa descansar por pelo menos 30 minutos, ainda embrulhado.",
+      "Desembrulha, fatia e finaliza com a própria gordura e os sucos que ficaram no papel."
+    ],
+    dica: "A temperatura interna é uma referência, mas o que manda mesmo é a carne estar macia quando você enfia a sonda. Eu gosto do cupim bem macio e suculento, mas ainda com estrutura pra fatiar. Na defumação, o tempo é referência, não regra: cada peça se comporta de um jeito."
   },
 };
