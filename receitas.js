@@ -243,6 +243,7 @@ window.RECEITAS = {
   7: {
     nome: "Focaccia",
     descricao: "Até pra quem nunca fez pão, vai amar essa receita de Natal.",
+    foto: "fotos/dia-07-focaccia.jpg",
     video: "https://www.instagram.com/reel/DgqWGvehwVa/",
     forno: "220 °C",
     ingredientes: [
