@@ -213,6 +213,7 @@ window.RECEITAS = {
     nome: "Cupim defumado",
     descricao: "Bora de churrasco? Macio, extremamente suculento e com uma crosta cheia de sabor.",
     foto: "fotos/dia-06-cupim.jpg",
+    video: "https://www.instagram.com/reel/DgnxTfxMjHc/",
     ingredientes: [
       {grupo: "Cupim", itens: [
         "1 peça de cupim com bastante gordura entremeada",
