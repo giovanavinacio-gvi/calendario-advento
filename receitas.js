@@ -240,4 +240,53 @@ window.RECEITAS = {
     ],
     dica: "A temperatura interna é uma referência, mas o que manda mesmo é a carne estar macia quando você enfia a sonda. Eu gosto do cupim bem macio e suculento, mas ainda com estrutura pra fatiar. Na defumação, o tempo é referência, não regra: cada peça se comporta de um jeito."
   },
+  7: {
+    nome: "Focaccia",
+    descricao: "Até pra quem nunca fez pão, vai amar essa receita de Natal.",
+    video: "https://www.instagram.com/reel/DgqWGvehwVa/",
+    forno: "220 °C",
+    ingredientes: [
+      {grupo: "Massa", itens: [
+        "400 ml de água morna",
+        "4 g de fermento biológico seco instantâneo",
+        "7 g de sal",
+        "10 g de açúcar",
+        "15 ml de azeite",
+        "500 g de farinha de trigo",
+        "Azeite pra untar e finalizar"
+      ]},
+      {grupo: "Cobertura 1", itens: [
+        "Tomate-cereja",
+        "Queijo parmesão",
+        "Alecrim",
+        "Azeite"
+      ]},
+      {grupo: "Cobertura 2", itens: [
+        "Cebola caramelizada",
+        "Queijo gorgonzola",
+        "Azeite"
+      ]}
+    ],
+    preparo: [
+      {titulo: "Massa", texto: [
+        "Numa tigela, mistura a água morna, o fermento, o sal, o açúcar e o azeite.",
+        "Vai colocando a farinha aos poucos até incorporar tudo. Cobre e deixa descansar 10 minutos.",
+        "Com as mãos molhadas, puxa as pontas da massa e dobra pro centro, girando a tigela. Faz umas 6 a 8 dobras por rodada.",
+        "Repete até completar 3 rodadas, com 15 minutos de descanso entre elas, sempre com a massa coberta."
+      ]},
+      {titulo: "Opção 1: pra assar no mesmo dia", texto: [
+        "Passa a massa pra uma assadeira bem untada com azeite, espalha delicado, cobre e deixa descansar por mais ou menos 1 hora, até crescer e ficar aerada."
+      ]},
+      {titulo: "Opção 2: pra assar no dia seguinte", texto: [
+        "Depois das dobras, rega com azeite, cobre e leva pra geladeira por umas 12 horas. No dia seguinte, passa pra assadeira untada e deixa descansar em temperatura ambiente por pelo menos 1 hora, até crescer."
+      ]},
+      {titulo: "Montagem", texto: [
+        "Rega com azeite e aperta delicado com a ponta dos dedos, fazendo as cavidades da focaccia.",
+        "Coloca a cobertura que você quiser.",
+        "Forno a 220 °C por 25 a 30 minutos, até ficar bem dourada.",
+        "Tira da assadeira e deixa amornar numa grade."
+      ]}
+    ],
+    dica: "Essa massa tem 80% de hidratação, por isso ela é pegajosa mesmo. Não coloca mais farinha nas dobras, só molha as mãos que facilita. E usa a criatividade nas coberturas: com a mesma massa você faz várias combinações diferentes."
+  },
 };
