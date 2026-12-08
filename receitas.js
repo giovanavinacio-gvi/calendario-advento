@@ -290,4 +290,36 @@ window.RECEITAS = {
     ],
     dica: "Essa massa tem 80% de hidratação, por isso ela é pegajosa mesmo. Não coloca mais farinha nas dobras, só molha as mãos que facilita. E usa a criatividade nas coberturas: com a mesma massa você faz várias combinações diferentes."
   },
+  8: {
+    nome: "Salada de burrata",
+    descricao: "A salada que todo mundo me pede pra fazer na ceia de Natal, fica deliciosa: salada de burrata com pêssegos grelhados, presunto cru e pistache.",
+    foto: "fotos/dia-08-salada.jpg",
+    ingredientes: [
+      {grupo: "Salada", itens: [
+        "2 burratas",
+        "3 pêssegos firmes",
+        "100 g de presunto cru",
+        "50 g de pistache sem casca",
+        "Rúcula ou mix de folhas",
+        "Azeite de oliva extravirgem",
+        "Flor de sal",
+        "Pimenta-do-reino"
+      ]},
+      {grupo: "Molho", itens: [
+        "3 colheres (sopa) de azeite",
+        "1 colher (sopa) de vinagre balsâmico",
+        "1 colher (chá) de mel",
+        "Sal e pimenta-do-reino a gosto"
+      ]}
+    ],
+    preparo: [
+      "Corta os pêssegos em gomos, tira o caroço e pincela com azeite.",
+      "Leva pra grelha bem quente até dourar dos dois lados, sem deixar perder a firmeza.",
+      "Pica o pistache grosseiramente.",
+      "Mistura os ingredientes do molho até emulsionar.",
+      "Numa travessa, coloca as folhas, acomoda as burratas, os pêssegos grelhados e as fatias de presunto cru.",
+      "Finaliza com o pistache, o molho, a flor de sal e a pimenta-do-reino."
+    ],
+    dica: "Escolhe pêssegos maduros, mas ainda firmes. E a grelha tem que estar bem quente pra caramelizar o açúcar natural da fruta sem cozinhar demais a polpa."
+  },
 };
