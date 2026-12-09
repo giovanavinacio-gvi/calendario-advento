@@ -345,6 +345,7 @@ window.RECEITAS = {
   },
   10: {
     nome: "Maminha recheada com\nfarofa de linguiça",
+    descricao: "Fim de ano chama churrasco.",
     foto: "fotos/dia-10-maminha.jpg",
     rendimento: "6 a 8 porções",
     ingredientes: [
