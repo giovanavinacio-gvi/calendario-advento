@@ -345,7 +345,7 @@ window.RECEITAS = {
   },
   10: {
     nome: "Maminha recheada com\nfarofa de linguiça",
-    descricao: "Fim de ano chama churrasco.",
+    descricao: "Fim de ano chama churrasco, e claro, tudo Maturatta. Afinal, Maturatta é churrasco e ponto.",
     foto: "fotos/dia-10-maminha.jpg",
     rendimento: "6 a 8 porções",
     ingredientes: [
@@ -376,6 +376,6 @@ window.RECEITAS = {
       "Doura bem a capa de gordura, vira e doura do outro lado. Continua assando até o centro do recheio chegar em 74\u00a0°C.",
       "Tira da churrasqueira, deixa descansar uns minutinhos, tira os palitos, fatia e serve."
     ],
-    dica: "O segredo é assar a maminha devagar, pro calor chegar no centro sem queimar por fora. E durante o preparo, a farofa absorve parte dos sucos da carne e fica ainda mais úmida e saborosa. E claro, tudo Maturatta. Afinal, Maturatta é churrasco e ponto."
+    dica: "O segredo é assar a maminha devagar, pro calor chegar no centro sem queimar por fora. E durante o preparo, a farofa absorve parte dos sucos da carne e fica ainda mais úmida e saborosa."
   },
 };
