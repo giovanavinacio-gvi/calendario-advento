@@ -295,6 +295,7 @@ window.RECEITAS = {
     nome: "Salada de burrata",
     descricao: "A salada que todo mundo me pede pra fazer na ceia de Natal, fica deliciosa: salada de burrata com pêssegos grelhados, presunto cru e pistache.",
     foto: "fotos/dia-08-salada.jpg",
+    video: "https://www.instagram.com/p/Dgs62tMs-vo/",
     ingredientes: [
       {grupo: "Salada", itens: [
         "2 burratas",
