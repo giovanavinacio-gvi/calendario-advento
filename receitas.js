@@ -324,8 +324,8 @@ window.RECEITAS = {
     dica: "Escolhe pêssegos maduros, mas ainda firmes. E a grelha tem que estar bem quente pra caramelizar o açúcar natural da fruta sem cozinhar demais a polpa."
   },
   9: {
-    nome: "Torta folhada\nde pera",
-    descricao: "Entrada pra ceia de Natal com apenas 4 ingredientes, olha como é fácil! Torta folhada de pera, gorgonzola e mel.",
+    nome: "Torta folhada\nde pêra",
+    descricao: "Entrada pra ceia de Natal com apenas 4 ingredientes, olha como é fácil! Torta folhada de pêra, gorgonzola e mel.",
     foto: "fotos/dia-09-torta.jpg",
     rendimento: "6 a 8 porções",
     tempo: "35 minutos",
@@ -342,5 +342,39 @@ window.RECEITAS = {
       "Assa até ficar bem dourada e crocante: forno a 200\u00a0°C por 25 a 30 minutos ou air fryer a 180\u00a0°C por 15 a 20 minutos.",
       "Finaliza com fios de mel e serve ainda quente."
     ]
+  },
+  10: {
+    nome: "Maminha recheada com\nfarofa de linguiça",
+    foto: "fotos/dia-10-maminha.jpg",
+    rendimento: "6 a 8 porções",
+    ingredientes: [
+      {grupo: "Maminha", itens: [
+        "1 peça de maminha Maturatta",
+        "Sal a gosto",
+        "Palitos de espetinho pra fechar a carne"
+      ]},
+      {grupo: "Farofa de linguiça", itens: [
+        "300 g de linguiça Maturatta",
+        "2 colheres (sopa) de manteiga",
+        "1 cebola picada",
+        "3 dentes de alho picados",
+        "100 ml de vinho branco seco",
+        "150 g de farinha de mandioca",
+        "2 colheres (sopa) de alho frito",
+        "Cheiro-verde a gosto",
+        "Sal e pimenta-do-reino a gosto"
+      ]}
+    ],
+    preparo: [
+      "Corta a linguiça em cubinhos, com a pele mesmo. Derrete a manteiga numa frigideira e doura bem a linguiça.",
+      "Junta a cebola e o alho e refoga. Coloca o vinho branco e deixa reduzir, raspando o fundo pra incorporar todo o sabor do refogado.",
+      "Junta a farinha de mandioca e mistura bem. Tempera com sal, pimenta, cheiro-verde e alho frito. Reserva e deixa esfriar.",
+      "Com uma faca afiada, abre um bolso no centro da maminha, sem furar as laterais.",
+      "Recheia com a farofa de linguiça e fecha a abertura com os palitos.",
+      "Tempera com sal e leva pra churrasqueira, em brasa moderada pra baixa, pra assar devagar.",
+      "Doura bem a capa de gordura, vira e doura do outro lado. Continua assando até o centro do recheio chegar em 74\u00a0°C.",
+      "Tira da churrasqueira, deixa descansar uns minutinhos, tira os palitos, fatia e serve."
+    ],
+    dica: "O segredo é assar a maminha devagar, pro calor chegar no centro sem queimar por fora. E durante o preparo, a farofa absorve parte dos sucos da carne e fica ainda mais úmida e saborosa. E claro, tudo Maturatta. Afinal, Maturatta é churrasco e ponto."
   },
 };
