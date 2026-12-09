@@ -323,4 +323,24 @@ window.RECEITAS = {
     ],
     dica: "Escolhe pêssegos maduros, mas ainda firmes. E a grelha tem que estar bem quente pra caramelizar o açúcar natural da fruta sem cozinhar demais a polpa."
   },
+  9: {
+    nome: "Torta folhada\nde pera",
+    descricao: "Entrada pra ceia de Natal com apenas 4 ingredientes, olha como é fácil! Torta folhada de pera, gorgonzola e mel.",
+    foto: "fotos/dia-09-torta.jpg",
+    rendimento: "6 a 8 porções",
+    tempo: "35 minutos",
+    ingredientes: [
+      "300 g de massa folhada laminada",
+      "2 peras maduras, mas firmes",
+      "150 g de queijo gorgonzola",
+      "2 colheres (sopa) de mel"
+    ],
+    preparo: [
+      "Corta as peras ao meio, tira as sementes e fatia fininho, com a casca mesmo.",
+      "Abre a massa numa assadeira com papel-manteiga e distribui as fatias de pera, uma por cima da outra, deixando 2 cm de borda livre.",
+      "Dobra as bordas pra dentro, formando uma moldurinha, e esfarela o gorgonzola por cima.",
+      "Assa até ficar bem dourada e crocante: forno a 200\u00a0°C por 25 a 30 minutos ou air fryer a 180\u00a0°C por 15 a 20 minutos.",
+      "Finaliza com fios de mel e serve ainda quente."
+    ]
+  },
 };
