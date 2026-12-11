@@ -383,7 +383,7 @@ window.RECEITAS = {
     nome: "Torta de limão",
     subtitulo: "A sobremesa que é a favorita da ceia de Natal",
     descricao: "Uma receita especial da minha mãe, com uma camada de ganache de chocolate branco que equilibra perfeitamente a acidez do limão. E o melhor, não precisa ir ao forno.",
-    foto: "fotos/dia-11-torta-limao.jpg",
+    foto: "fotos/dia-11-torta-limao-v2.jpg",
     ingredientes: [
       {grupo: "Base", itens: [
         "200 g de bolacha maisena",
