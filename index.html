@@ -56,6 +56,7 @@ h1 .nome{display:block;font:400 clamp(40px,6.5vw,68px)/1.02 Anton,Impact,sans-se
 .deco{display:flex;justify-content:center;align-items:flex-end;gap:2px;text-align:center;line-height:1.15;opacity:.9}
 .deco svg{display:block}
 .deco.bottom{position:absolute;bottom:9%;left:6px;right:6px}
+.deco.flow{position:static;margin-top:3px;font-size:clamp(10px,10cqh,14px)}
 .deco.corner{position:absolute;bottom:9%;right:9%}
 .tag{font:italic 700 clamp(11px,7.5cqh,15px)/1.15 "Playfair Display",serif}
 .script{font:italic 900 clamp(18px,14cqh,32px)/1 "Playfair Display",serif;margin-top:4px}
@@ -207,7 +208,7 @@ const DECO = {
  2:`<div class="deco corner">${estrela(16)}</div>`,
  6:`<div class="deco bottom tag">noite<br>feliz</div>`,
  8:`<div class="deco bottom">${estrela(10)}${estrela(18)}${estrela(10)}</div>`,
- 10:`<div class="deco bottom tag">fim de ano<br>chama churrasco</div>`,
+ 10:`<div class="deco tag flow">fim de ano<br>chama churrasco</div>`,
  12:`<div class="deco bottom">${chama}</div>`,
  13:`<div class="deco bottom">${arvore(24)}</div>`,
  17:`<div class="deco bottom tag">faltam 8 dias<br>pro Natal</div>`,
