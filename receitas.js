@@ -379,4 +379,44 @@ window.RECEITAS = {
     ],
     dica: "O segredo é assar a maminha devagar, pro calor chegar no centro sem queimar por fora. E durante o preparo, a farofa absorve parte dos sucos da carne e fica ainda mais úmida e saborosa."
   },
+  11: {
+    nome: "Torta de limão",
+    subtitulo: "A sobremesa que é a favorita da ceia de Natal",
+    descricao: "Uma receita especial da minha mãe, com uma camada de ganache de chocolate branco que equilibra perfeitamente a acidez do limão. E o melhor, não precisa ir ao forno.",
+    foto: "fotos/dia-11-torta-limao.jpg",
+    ingredientes: [
+      {grupo: "Base", itens: [
+        "200 g de bolacha maisena",
+        "100 g de manteiga sem sal derretida"
+      ]},
+      {grupo: "Ganache de chocolate branco", itens: [
+        "200 g de chocolate branco",
+        "100 g de creme de leite"
+      ]},
+      {grupo: "Mousse de limão", itens: [
+        "1 lata de leite condensado (395 g)",
+        "1 caixinha de creme de leite (200 g)",
+        "100 ml de suco de limão-taiti"
+      ]},
+      {grupo: "Finalização", itens: [
+        "Raspas de limão a gosto"
+      ]}
+    ],
+    preparo: [
+      {titulo: "Base", texto: [
+        "Tritura a bolacha até virar uma farofa fina, junta a manteiga derretida até ficar com textura de areia úmida.",
+        "Forra o fundo e as laterais de uma forma de fundo removível, apertando bem pra compactar. Leva pra geladeira enquanto faz a ganache."
+      ]},
+      {titulo: "Ganache", texto: [
+        "Derrete o chocolate branco no micro-ondas, de 30 em 30 segundos, mexendo entre cada intervalo. Junta o creme de leite até ficar lisa e homogênea.",
+        "Espalha sobre a base e volta pra geladeira até firmar."
+      ]},
+      {titulo: "Mousse", texto: [
+        "Bate no liquidificador o leite condensado, o creme de leite e o suco de limão até ficar um creme homogêneo.",
+        "Espalha sobre a ganache já firme e leva pra geladeira por pelo menos 4 horas, de preferência de um dia pro outro.",
+        "Desenforma e finaliza com raspas de limão."
+      ]}
+    ],
+    dica: "Não precisa colocar gelatina no mousse, a acidez do limão já deixa o creme com consistência. E na hora de raspar o limão, usa só a parte verde da casca pra não amargar."
+  },
 };
