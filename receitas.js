@@ -328,6 +328,7 @@ window.RECEITAS = {
     nome: "Torta folhada\nde pêra",
     descricao: "Entrada pra ceia de Natal com apenas 4 ingredientes, olha como é fácil! Torta folhada de pêra, gorgonzola e mel.",
     foto: "fotos/dia-09-torta.jpg",
+    video: "https://www.instagram.com/p/DgvekJjME4s/",
     rendimento: "6 a 8 porções",
     tempo: "35 minutos",
     ingredientes: [
@@ -348,6 +349,7 @@ window.RECEITAS = {
     nome: "Maminha recheada com\nfarofa de linguiça",
     descricao: "Fim de ano chama churrasco, e claro, tudo Maturatta. Afinal, Maturatta é churrasco e ponto.",
     foto: "fotos/dia-10-maminha.jpg",
+    video: "https://www.instagram.com/p/DgyEgIWMuiO/",
     rendimento: "6 a 8 porções",
     ingredientes: [
       {grupo: "Maminha", itens: [
@@ -384,6 +386,7 @@ window.RECEITAS = {
     subtitulo: "A sobremesa que é a favorita da ceia de Natal",
     descricao: "Uma receita especial da minha mãe, com uma camada de ganache de chocolate branco que equilibra perfeitamente a acidez do limão. E o melhor, não precisa ir ao forno.",
     foto: "fotos/dia-11-torta-limao-v2.jpg",
+    video: "https://www.instagram.com/p/Dg0oGmUsRv_/",
     ingredientes: [
       {grupo: "Base", itens: [
         "200 g de bolacha maisena",
