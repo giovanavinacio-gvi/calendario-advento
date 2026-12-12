@@ -426,6 +426,7 @@ window.RECEITAS = {
     nome: "Costela",
     descricao: "Chega de fazer aquele pernil seco na ceia.",
     foto: "fotos/dia-12-costela.jpg",
+    video: "https://www.instagram.com/reel/Dg3OA6LsaqO/",
     rendimento: "4 a 6 pessoas",
     tempo: "umas 3 horas, sem contar a marinada",
     ingredientes: [
