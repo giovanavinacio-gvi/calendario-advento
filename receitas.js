@@ -422,4 +422,36 @@ window.RECEITAS = {
     ],
     dica: "Não precisa colocar gelatina no mousse, a acidez do limão já deixa o creme com consistência. E na hora de raspar o limão, usa só a parte verde da casca pra não amargar."
   },
+  12: {
+    nome: "Costela",
+    descricao: "Chega de fazer aquele pernil seco na ceia.",
+    foto: "fotos/dia-12-costela.jpg",
+    rendimento: "4 a 6 pessoas",
+    tempo: "umas 3 horas, sem contar a marinada",
+    ingredientes: [
+      "1,5 kg de costelinha suína",
+      "3 maçãs Fuji",
+      "3 cebolas",
+      "4 dentes de alho amassados",
+      "2 colheres (sopa) de mostarda Dijon",
+      "2 colheres (sopa) de mel",
+      "2 colheres (sopa) de vinagre de maçã",
+      "2 colheres (sopa) de azeite",
+      "150 ml de vinho branco seco",
+      "30 g de manteiga",
+      "18 g de sal",
+      "Pimenta-do-reino a gosto",
+      "Tomilho fresco a gosto",
+      "Alecrim fresco a gosto"
+    ],
+    preparo: [
+      "Mistura a mostarda, o mel, o vinagre, o azeite, o alho, o sal e a pimenta até virar uma pastinha. Espalha por toda a costelinha, dos dois lados. Se der, deixa marinar por 2 horas na geladeira.",
+      "Numa assadeira, coloca as cebolas, o tomilho e o alecrim no fundo. Acomoda a costelinha por cima, com os ossos pra baixo, e coloca o vinho branco no fundo.",
+      "Cobre bem com papel-alumínio e leva pro forno a 160\u00a0°C por umas 2 horas.",
+      "Tira o papel, distribui as maçãs em gomos grossos, com casca e sem semente, em volta da carne. Coloca a manteiga e rega com o caldo do próprio assado.",
+      "Aumenta o forno pra 200\u00a0°C e assa sem o papel por mais 30 a 40 minutos, regando de vez em quando, até ficar bem dourada.",
+      "Tira a carne, as maçãs e as cebolas. Leva o caldo pro fogo e deixa reduzir até encorpar. Serve a costelinha com as maçãs, as cebolas e esse molho."
+    ],
+    dica: "Coloca as maçãs só no final pra elas pegarem o sabor do assado, caramelizarem e ficarem macias sem desmanchar. O vinagre de maçã e o vinho branco equilibram a gordura da carne e o docinho do mel e das frutas."
+  },
 };
