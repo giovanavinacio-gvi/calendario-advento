@@ -458,6 +458,7 @@ window.RECEITAS = {
   13: {
     nome: "Salpicão",
     descricao: "Uma versão mais leve e fresca do tradicional, sem maionese e sem batata palha, com molho de iogurte, um toque de sumac e a crocância das nozes.",
+    foto: "fotos/dia-13-salpicao.jpg",
     rendimento: "umas 16 a 20 barquinhas",
     ingredientes: [
       {grupo: "Salpicão", itens: [
