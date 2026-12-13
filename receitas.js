@@ -455,4 +455,41 @@ window.RECEITAS = {
     ],
     dica: "Coloca as maçãs só no final pra elas pegarem o sabor do assado, caramelizarem e ficarem macias sem desmanchar. O vinagre de maçã e o vinho branco equilibram a gordura da carne e o docinho do mel e das frutas."
   },
+  13: {
+    nome: "Salpicão",
+    descricao: "Uma versão mais leve e fresca do tradicional, sem maionese e sem batata palha, com molho de iogurte, um toque de sumac e a crocância das nozes.",
+    rendimento: "umas 16 a 20 barquinhas",
+    ingredientes: [
+      {grupo: "Salpicão", itens: [
+        "2 a 3 pés de mini alface-romana",
+        "300 g de frango cozido e desfiado",
+        "1 talo de alho-poró",
+        "1 maçã verde",
+        "1 maçã vermelha",
+        "1 cenoura ralada",
+        "1/2 lata de milho-verde",
+        "50 g de uvas-passas claras e escuras",
+        "100 ml de vinho branco seco",
+        "60 g de nozes picadas",
+        "Suco de 1/2 limão"
+      ]},
+      {grupo: "Molho", itens: [
+        "170 g de iogurte natural integral",
+        "100 g de creme de leite",
+        "1 colher (sopa) de mostarda Dijon",
+        "1 colher (chá) de sumac",
+        "2 colheres (sopa) de azeite",
+        "Suco de 1/2 limão",
+        "Sal e pimenta-do-reino a gosto"
+      ]}
+    ],
+    preparo: [
+      "Deixa as uvas-passas hidratando no vinho branco por uns 15 minutos.",
+      "Corta o alho-poró em fatias finas, as maçãs em cubinhos com casca e rega com suco de limão pra não escurecer. Rala a cenoura.",
+      "Numa tigela, junta o frango desfiado, o alho-poró, as maçãs, a cenoura, o milho e as passas já escorridas. Tempera com sal, pimenta e sumac.",
+      "Junta o creme de leite, o iogurte e a mostarda, mistura bem. Coloca o azeite e o suco de limão, mistura de novo e ajusta o tempero.",
+      "Separa, higieniza e seca as folhas de mini alface-romana. Distribui o salpicão nas folhas, formando as barquinhas, e finaliza com as nozes picadas."
+    ],
+    dica: "O sumac é uma especiaria muito usada na culinária do Oriente Médio, que traz uma acidez frutada pro preparo, e as nozes entram no lugar da batata palha, pra dar crocância e sabor."
+  },
 };
