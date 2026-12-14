@@ -493,4 +493,33 @@ window.RECEITAS = {
     ],
     dica: "O sumac é uma especiaria muito usada na culinária do Oriente Médio, que traz uma acidez frutada pro preparo, e as nozes entram no lugar da batata palha, pra dar crocância e sabor."
   },
+  14: {
+    nome: "Picanha",
+    subtitulo: "Na minha ceia de Natal tem que ter picanha.",
+    descricao: "Um jeito diferente de servir um dos cortes que todo mundo ama, o glaze agridoce combina super bem com o sabor da carne na brasa.",
+    foto: "fotos/dia-14-picanha.jpg",
+    ingredientes: [
+      {grupo: "Picanha", itens: [
+        "1 peça de picanha",
+        "Sal a gosto",
+        "Pimenta-do-reino a gosto"
+      ]},
+      {grupo: "Glaze", itens: [
+        "80 ml de whisky",
+        "60 g de mel",
+        "1 colher (sopa) de mostarda Dijon",
+        "1 colher (sopa) de molho inglês",
+        "1 colher (sopa) de açúcar mascavo",
+        "1 colher (sopa) de vinagre de maçã",
+        "20 g de manteiga"
+      ]}
+    ],
+    preparo: [
+      "Leva a picanha inteira pra churrasqueira e sela dos dois lados, dourando bem a capa de gordura.",
+      "Tira da churrasqueira, corta em steaks grossos e tempera com sal e pimenta-do-reino.",
+      "Volta os steaks pra grelha, em brasa forte, até chegar no ponto que você gosta.",
+      "Pro glaze, coloca numa frigideira o whisky, o mel, a mostarda, o molho inglês, o açúcar mascavo e o vinagre de maçã. Deixa reduzir em fogo médio pra baixo até ficar com consistência de calda. Finaliza com a manteiga, misturando bem.",
+      "Com os steaks no ponto, mergulha no glaze, envolvendo toda a superfície da carne. Deixa descansar uns minutinhos, fatia e finaliza com mais um pouco do molho."
+    ]
+  },
 };
