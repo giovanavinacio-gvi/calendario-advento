@@ -522,4 +522,28 @@ window.RECEITAS = {
       "Com os steaks no ponto, mergulha no glaze, envolvendo toda a superfície da carne. Deixa descansar uns minutinhos, fatia e finaliza com mais um pouco do molho."
     ]
   },
+  15: {
+    nome: "Suflê de milho",
+    descricao: "Milho com queijo, existe combinação melhor que essa?",
+    foto: "fotos/dia-15-sufle.jpg",
+    forno: "180\u00a0°C",
+    ingredientes: [
+      "2 latas de milho-verde escorrido (340 g no total)",
+      "200 g de creme de leite e 100 ml de leite",
+      "100 g de manteiga derretida, mais um pouco pra untar",
+      "2 ovos",
+      "80 g de fubá fino e 40 g de farinha de trigo",
+      "1 colher (sopa) de açúcar e 1/2 colher (chá) de sal",
+      "2 colheres (chá) de fermento químico em pó",
+      "150 g de queijo meia-cura ralado"
+    ],
+    preparo: [
+      "Preaquece o forno a 180\u00a0°C e unta um refratário médio com manteiga.",
+      "Bate metade do milho no liquidificador com o leite, o creme de leite, os ovos e a manteiga já morna.",
+      "Numa tigela, mistura o fubá, a farinha, o açúcar e o sal. Junta o creme batido aos poucos, mexendo até desfazer os gruminhos.",
+      "Incorpora os grãos de milho que sobraram. Por último, mistura o fermento delicadamente.",
+      "Despeja no refratário e distribui o queijo por toda a superfície.",
+      "Assa por 35 a 45 minutos. Quando o queijo estiver dourado e o centro firme, mas ainda úmido, tira do forno. Serve de colher, ainda quente."
+    ]
+  },
 };
