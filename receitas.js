@@ -546,4 +546,28 @@ window.RECEITAS = {
       "Assa por 35 a 45 minutos. Quando o queijo estiver dourado e o centro firme, mas ainda úmido, tira do forno. Serve de colher, ainda quente."
     ]
   },
+  16: {
+    nome: "Barquinhas de camarão",
+    descricao: "A entrada de Natal que vai impressionar sem dar trabalho.",
+    foto: "fotos/dia-16-camarao.jpg",
+    rendimento: "12 a 15 barquinhas",
+    forno: "180\u00a0°C",
+    ingredientes: [
+      "150 g de massa filo e 60 g de manteiga derretida",
+      "400 g de camarão limpo e 200 g de requeijão cremoso",
+      "1 talo de alho-poró em rodelas finas e 2 dentes de alho picados",
+      "1 colher (sopa) de manteiga e 1 fio de azeite",
+      "50 ml de vinho branco seco",
+      "Raspas de 1 limão-siciliano e suco de 1/2 limão-siciliano",
+      "Sal, pimenta-do-reino e cebolete picada a gosto"
+    ],
+    preparo: [
+      "Corta a massa em quadrados de 10 cm. Pra cada barquinha, sobrepõe 4 quadrados, alternando as pontas e pincelando manteiga entre as folhas. Mantém o resto da massa coberto pra não ressecar.",
+      "Acomoda em formas de muffin e assa em forno a 180\u00a0°C por 10 a 15 minutos. Desenforma e deixa esfriar. Rende de 12 a 15 barquinhas.",
+      "Seca os camarões e tempera com sal e pimenta. Doura em pequenas porções no azeite até ficarem opacos. Reserva um inteiro por barquinha e pica os demais.",
+      "Na mesma frigideira, derrete a manteiga e refoga o alho-poró até amaciar. Junta o alho, mexe e coloca o vinho. Raspa o fundo e deixa reduzir bem.",
+      "Abaixa o fogo, mistura o requeijão e os camarões picados. Desliga e ajusta o tempero com o suco e parte das raspas de limão.",
+      "Recheia só na hora de servir pra manter a massa crocante. Finaliza com os camarões inteiros, a cebolete e as raspas restantes."
+    ]
+  },
 };
