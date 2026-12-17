@@ -570,4 +570,38 @@ window.RECEITAS = {
       "Recheia só na hora de servir pra manter a massa crocante. Finaliza com os camarões inteiros, a cebolete e as raspas restantes."
     ]
   },
+  17: {
+    nome: "Tábua de churrasco",
+    descricao: "Bife ancho assado e linguiça com queijo brie e, pra dar um toque de Natal, uma geleia de cereja. E claro, todos os cortes são Maturatta, porque Maturatta é churrasco e ponto.",
+    foto: "fotos/dia-17-tabua.jpg",
+    ingredientes: [
+      {grupo: "Bife ancho", itens: [
+        "1 peça de bife ancho Maturatta",
+        "3 colheres (sopa) de mostarda Dijon",
+        "1 colher (sopa) de pimenta-do-reino em grãos",
+        "Sal de parrilla a gosto",
+        "Alecrim fresco a gosto",
+        "Tomilho fresco a gosto"
+      ]},
+      {grupo: "Linguiça com brie", itens: [
+        "1 pacote de linguiça Maturatta",
+        "1 peça de queijo brie",
+        "3 colheres (sopa) de geleia de pimenta"
+      ]}
+    ],
+    preparo: [
+      {titulo: "Bife ancho", texto: [
+        "No pilão, macera a pimenta-do-reino, o alecrim, o tomilho e o sal de parrilla.",
+        "Espalha a mostarda Dijon por toda a carne e distribui a mistura de temperos.",
+        "Leva pra churrasqueira, em brasa moderada, e deixa assar devagar, virando pra dourar todos os lados.",
+        "Quando chegar no ponto que você gosta, tira e deixa descansar uns minutinhos. Fatia contra as fibras e serve."
+      ]},
+      {titulo: "Linguiça com queijo brie", texto: [
+        "Assa a linguiça na churrasqueira até ficar dourada e bem cozida.",
+        "Coloca o brie numa frigideira de ferro e leva pra churrasqueira até ficar cremoso por dentro.",
+        "Corta a linguiça em pedaços e coloca em volta do queijo. Abre a superfície do brie e finaliza com a geleia de pimenta.",
+        "Serve ainda quente, mergulhando os pedaços de linguiça no queijo cremoso."
+      ]}
+    ]
+  },
 };
