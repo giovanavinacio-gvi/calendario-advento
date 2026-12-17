@@ -573,7 +573,7 @@ window.RECEITAS = {
   17: {
     nome: "Tábua de churrasco",
     descricao: "Bife ancho assado e linguiça com queijo brie e, pra dar um toque de Natal, uma geleia de cereja. E claro, todos os cortes são Maturatta, porque Maturatta é churrasco e ponto.",
-    foto: "fotos/dia-17-tabua.jpg",
+    foto: "fotos/dia-17-tabua-v2.jpg",
     ingredientes: [
       {grupo: "Bife ancho", itens: [
         "1 peça de bife ancho Maturatta",
