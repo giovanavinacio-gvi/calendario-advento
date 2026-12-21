@@ -459,6 +459,7 @@ window.RECEITAS = {
     nome: "Salpicão",
     descricao: "Uma versão mais leve e fresca do tradicional, sem maionese e sem batata palha, com molho de iogurte, um toque de sumac e a crocância das nozes.",
     foto: "fotos/dia-13-salpicao.jpg",
+    video: "https://www.instagram.com/p/Dg5y2t6MdrO/",
     rendimento: "umas 16 a 20 barquinhas",
     ingredientes: [
       {grupo: "Salpicão", itens: [
@@ -498,6 +499,7 @@ window.RECEITAS = {
     subtitulo: "Na minha ceia de Natal tem que ter picanha.",
     descricao: "Um jeito diferente de servir um dos cortes que todo mundo ama, o glaze agridoce combina super bem com o sabor da carne na brasa.",
     foto: "fotos/dia-14-picanha.jpg",
+    video: "https://www.instagram.com/p/Dg8XqFpMHs_/",
     ingredientes: [
       {grupo: "Picanha", itens: [
         "1 peça de picanha",
@@ -526,6 +528,7 @@ window.RECEITAS = {
     nome: "Suflê de milho",
     descricao: "Milho com queijo, existe combinação melhor que essa?",
     foto: "fotos/dia-15-sufle.jpg",
+    video: "https://www.instagram.com/p/Dg-7WAbsBJ9/",
     forno: "180\u00a0°C",
     ingredientes: [
       "2 latas de milho-verde escorrido (340 g no total)",
@@ -550,6 +553,7 @@ window.RECEITAS = {
     nome: "Barquinhas de camarão",
     descricao: "A entrada de Natal que vai impressionar sem dar trabalho.",
     foto: "fotos/dia-16-camarao.jpg",
+    video: "https://www.instagram.com/p/DhBgEECs05A/",
     rendimento: "12 a 15 barquinhas",
     forno: "180\u00a0°C",
     ingredientes: [
@@ -574,6 +578,7 @@ window.RECEITAS = {
     nome: "Tábua de churrasco",
     descricao: "Bife ancho assado e linguiça com queijo brie e, pra dar um toque de Natal, uma geleia de cereja. E claro, todos os cortes são Maturatta, porque Maturatta é churrasco e ponto.",
     foto: "fotos/dia-17-tabua-v2.jpg",
+    video: "https://www.instagram.com/p/DhEE6uwMsJM/",
     ingredientes: [
       {grupo: "Bife ancho", itens: [
         "1 peça de bife ancho Maturatta",
