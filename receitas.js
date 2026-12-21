@@ -604,4 +604,97 @@ window.RECEITAS = {
       ]}
     ]
   },
+  18: {
+    nome: "Chester com farofa",
+    descricao: "Esse Chester na churrasqueira fica suculento, uma receita da minha mãe e agora passou pra sua família também.",
+    foto: "fotos/dia-18-chester.jpg",
+    video: "https://www.instagram.com/p/DhGog_tsmms/",
+    ingredientes: [
+      "250 g de Farofa Santa Massa, 1 cebola picada e 1 colher (sopa) de manteiga",
+      "100 g de uvas-passas e 100 ml de vinho branco seco",
+      "100 g de castanhas picadas e salsinha a gosto",
+      "Raspas de 2 laranjas, divididas entre a farofa e a manteiga de ervas",
+      "1 Chester descongelado e sem os miúdos",
+      "150 g de manteiga em temperatura ambiente e 3 dentes de alho amassados",
+      "1 colher (sopa) de páprica, tomilho, alecrim e pimenta-do-reino a gosto",
+      "1 pacote de Pão de Alho Tradicional Santa Massa"
+    ],
+    preparo: [
+      "Doura a cebola em 1 colher de manteiga. Junta as passas e o vinho e deixa reduzir. Coloca as castanhas e a farofa. Desliga e mistura metade das raspas de laranja e a salsinha.",
+      "Mistura os 150 g de manteiga com o alho, a páprica, as ervas picadas, a pimenta e o resto das raspas. Reserva uma parte limpa pra pincelar.",
+      "Solta delicadamente a pele do peito com os dedos. Espalha a manteiga por baixo da pele e por fora da ave.",
+      "Pouco antes de assar, recheia a cavidade com parte da farofa, sem apertar. Amarra as coxas com barbante culinário. Reserva o resto da farofa à parte.",
+      "Assa na churrasqueira tampada, em calor indireto a 160 a 180\u00a0°C, por umas 3 horas. Pincela com a manteiga reservada ao longo do preparo.",
+      "Confere com o termômetro se o peito, a parte mais grossa da coxa e o centro do recheio chegaram em pelo menos 74\u00a0°C. Deixa descansar por 15 minutos.",
+      "Doura o pão de alho na grelha. Serve com a ave, a farofa úmida do recheio e a farofa reservada."
+    ],
+    dica: "O melhor jeito de comer é recheando o pão de alho Santa Massa com uma fatia de Chester. Isso muda o seu churrasco."
+  },
+  19: {
+    nome: "Chocotorta",
+    subtitulo: "Sobremesa de Natal fácil, sem forno e que fica uma delícia.",
+    descricao: "Eu trouxe uma inspiração argentina, chama Chocotorta, e claro, de doce de leite.",
+    foto: "fotos/dia-19-chocotorta.jpg",
+    video: "https://www.instagram.com/p/DhJOiotsJPG/",
+    ingredientes: [
+      "500 g de biscoito de chocolate sem recheio",
+      "500 g de doce de leite firme",
+      "500 g de cream cheese em temperatura ambiente",
+      "200 ml de café frio ou leite",
+      "Pra ganache opcional, 150 g de chocolate meio amargo picado e 100 g de creme de leite"
+    ],
+    preparo: [
+      "Mexe o cream cheese até ficar liso, junta o doce de leite aos poucos e mistura até virar um creme uniforme.",
+      "Coloca o café ou o leite num prato fundo e passa os biscoitos rapidinho, um de cada vez, pra não desmanchar.",
+      "Cobre o fundo de uma forma de 20x20 cm com os biscoitos, quebrando alguns pra preencher as laterais. Espalha uma camada de creme e vai alternando biscoito e creme até acabar, finalizando com o creme.",
+      "Se quiser a cobertura, aquece o creme de leite até começar a soltar vapor, despeja sobre o chocolate, espera 1 minuto e mexe do centro pras bordas. Deixa amornar e espalha por cima.",
+      "Cobre e leva pra geladeira por pelo menos 6 horas. Se puder, faz na véspera, que os biscoitos amolecem e as camadas ficam firmes na hora de cortar."
+    ]
+  },
+  20: {
+    nome: "Pastel de linguiça",
+    subtitulo: "Entradinha fácil e rápida pra sua ceia de Natal.",
+    descricao: "Pastel de frigideira com linguiça e Catupiry, tem coisa melhor que isso?",
+    foto: "fotos/dia-20-pastel.jpg",
+    video: "https://www.instagram.com/p/DhLzT5VMmQ1/",
+    ingredientes: [
+      "4 tortillas médias de trigo",
+      "300 g de linguiça fresca sem a tripa",
+      "120 g de Catupiry ou requeijão culinário firme",
+      "80 g de muçarela ralada",
+      "2 colheres (sopa) de salsinha picada",
+      "1 fio de azeite, se precisar",
+      "Geleia de pimenta a gosto pra servir"
+    ],
+    preparo: [
+      "Doura a linguiça numa frigideira, desmanchando bem com a espátula. Cozinha por completo e escorre o excesso de gordura.",
+      "Desliga o fogo, espera amornar e mistura o Catupiry e a salsinha. Divide o recheio em 4 partes.",
+      "Em uma metade de cada tortilla, espalha parte da muçarela, coloca a linguiça cremosa e cobre com o resto da muçarela, deixando a borda livre.",
+      "Dobra ao meio, aperta de leve e doura numa frigideira antiaderente em fogo médio, dos dois lados, até ficar crocante e o queijo derreter.",
+      "Corta cada meia-lua em 3 porções e serve na hora com a geleia de pimenta à parte."
+    ]
+  },
+  21: {
+    nome: "Crosta de parmesão e\ncrosta de gorgonzola",
+    subtitulo: "Fim de ano chama churrasco e churrasco chama Maturatta.",
+    descricao: "Pra dar aquele toque especial, preparei a maminha com crosta de parmesão e bife ancho com gorgonzola.",
+    foto: "fotos/dia-21-crostas.jpg",
+    ingredientes: [
+      "2 bifes altos de maminha Maturatta de 250 g cada",
+      "2 bifes altos de ancho Maturatta de 250 g cada",
+      "Sal de parrilla, pimenta-do-reino e 1 fio de azeite",
+      "1 cabeça de alho pra assar",
+      "Pra maminha, 20 g de parmesão ralado e 20 g de manteiga macia",
+      "Pro ancho, 70 g de gorgonzola e até 10 g de manteiga macia"
+    ],
+    preparo: [
+      "Corta a ponta da cabeça de alho, rega com azeite e tempera com sal. Embrulha em papel-alumínio e assa ao lado do carvão até ficar macio.",
+      "Aperta o alho pra tirar a polpa. Amassa 4 dentes com o parmesão e os 20 g de manteiga até virar uma pasta.",
+      "Em outra tigela, amassa o gorgonzola com um pouco de alho assado. Acrescenta a manteiga aos poucos, só até dar liga.",
+      "Tempera os bifes com sal, leva pra grelha e deixa até dourar dos dois lados.",
+      "Pouco antes do ponto que você gosta, distribui a pasta de parmesão sobre a maminha e a de gorgonzola sobre o ancho.",
+      "Pra gratinar, usa uma salamandra de churrasqueira ou o grill do forno já aquecido. Fica de olho e tira assim que o queijo borbulhar e dourar.",
+      "Deixa descansar uns minutinhos e fatia contra as fibras, mantendo a crosta pra cima."
+    ]
+  },
 };
