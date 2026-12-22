@@ -228,7 +228,9 @@ const hojeBR = () => {
 };
 const chegou = d => { const h = hojeBR(); return h.year > ANO || (h.year === ANO && h.month === 12 && (h.day > d || (h.day === d && h.hour * 60 + h.minute >= abreMin(d)))); };
 const pronta = d => d === 25 || !!R[d];
-const liberado = d => preview() || DEMO.includes(d) || (chegou(d) && pronta(d));
+/* portas liberadas antes da data, pra todo mundo */
+const SEMPRE = [25];
+const liberado = d => preview() || DEMO.includes(d) || SEMPRE.includes(d) || (chegou(d) && pronta(d));
 const motivo = d => { const h = hojeBR();
   if (chegou(d)) return ehHoje(d) ? "A receita de hoje está quase saindo. Volta daqui a pouquinho!" : "Essa receita está chegando. Volta daqui a pouquinho!";
   if (ehHoje(d)) return `Essa porta abre hoje às ${abreTxt(d)}.`;
