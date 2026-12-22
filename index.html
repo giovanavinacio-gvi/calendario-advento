@@ -257,7 +257,7 @@ const pintar = () => {
     const back = b.querySelector(".back");
     if (aberta && d === 25) {
       back.classList.add("natal");
-      back.innerHTML = `<span class="msg">${esc(NATAL)}</span><span class="script">Feliz Natal!</span><span class="ass">Júlia Carvalho</span>`;
+      back.innerHTML = `<span class="msg">${esc(NATAL)}</span><span class="script">Feliz Natal!</span><span class="ass">Me siga no Instagram</span>`;
     } else if (aberta) {
       back.classList.toggle("has-foto", !!(r && r.foto));
       back.style.backgroundImage = r && r.foto ? `url("${encodeURI(r.foto)}")` : "";
